@@ -17,6 +17,9 @@ The Packet Sniffer is a Python application built using Tkinter and Scapy that al
 2. **View Packet Data**: The application will display information about each captured packet in the text area below, including IP addresses, protocols, and payload data.
 3. **Stop Sniffing**: To stop capturing packets, simply close the application window.
 
+##Video Tutorial
+A visual demonstration of how to use this tool is provided in a video tutorial named "task_5_sniffer.mp4". You can find the tutorial in the same repository where this code is located. Watching the tutorial can provide additional guidance and insights into the functionality of the Packet Sniffer tool.
+
 ### About
 
 This Packet Sniffer application was created by [Zeeshan Asad](https://www.linkedin.com/in/zeeshan-asad-90630822a/) for educational and demonstration purposes. It demonstrates the use of Python libraries such as Tkinter and Scapy for capturing and analyzing network traffic in real-time.
