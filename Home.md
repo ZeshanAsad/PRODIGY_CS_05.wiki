@@ -1,0 +1,27 @@
+## Packet Sniffer
+
+### Overview
+
+The Packet Sniffer is a Python application built using Tkinter and Scapy that allows users to capture and analyze network packets in real-time. By starting the sniffer, users can monitor the traffic on their network and inspect packet headers and payloads.
+
+### Features
+
+- **Real-time Packet Capture**: The application captures network packets in real-time as they traverse the network interface.
+- **Packet Analysis**: Users can view detailed information about each captured packet, including source and destination IP addresses, protocols, and payload data.
+- **User-Friendly Interface**: The GUI provides an intuitive interface for starting and stopping the packet sniffing process and viewing captured packet data.
+- **Background Image**: The application features a customizable background image to enhance the visual appeal of the interface.
+
+### How to Use
+
+1. **Start Sniffing**: Click the "Start Sniffing" button to begin capturing network packets.
+2. **View Packet Data**: The application will display information about each captured packet in the text area below, including IP addresses, protocols, and payload data.
+3. **Stop Sniffing**: To stop capturing packets, simply close the application window.
+
+### About
+
+This Packet Sniffer application was created by [Zeeshan Asad](https://www.linkedin.com/in/zeeshan-asad-90630822a/) for educational and demonstration purposes. It demonstrates the use of Python libraries such as Tkinter and Scapy for capturing and analyzing network traffic in real-time.
+
+### License
+
+This project is licensed under the [MIT License](https://github.com/ZeshanAsad/PRODIGY_CS_05/blob/main/LICENSE), allowing for free use, modification, and distribution.
+However, users of this code are required to give credit to its original creator when using or modifying the code.
