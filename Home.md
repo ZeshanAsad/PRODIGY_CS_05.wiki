@@ -21,11 +21,11 @@ The Packet Sniffer is a Python application built using Tkinter and Scapy that al
 A visual demonstration of how to use this tool is provided in a video tutorial named "task_5_sniffer.mp4". You can find the tutorial in the same repository where this code is located. Watching the tutorial can provide additional guidance and insights into the functionality of the Packet Sniffer tool.
 
 ### Ethical Guidelines for Educational Settings
-Use for Educational Purposes: The Packet Sniffer tool should be used solely for educational purposes to learn about network protocols and packet analysis techniques.
-Respect Privacy: Users should avoid capturing sensitive or personal information transmitted over the network. Respect the privacy of others and refrain from intercepting unauthorized data.
-Compliance with Regulations: Users must comply with applicable laws and regulations regarding the monitoring and interception of network traffic.
-Transparency: When using the tool in educational settings, provide clear and transparent explanations of its purpose and limitations to students.
-Responsible Use: Encourage responsible use of the tool and emphasize the importance of ethical behavior in network monitoring and analysis.
+- **Use for Educational Purposes**: The Packet Sniffer tool should be used solely for educational purposes to learn about network protocols and packet analysis techniques.
+- **Respect Privacy**: Users should avoid capturing sensitive or personal information transmitted over the network. Respect the privacy of others and refrain from intercepting unauthorized data.
+- **Compliance with Regulations**: Users must comply with applicable laws and regulations regarding the monitoring and interception of network traffic.
+- **Transparency**: When using the tool in educational settings, provide clear and transparent explanations of its purpose and limitations to students.
+- **Responsible Use**: Encourage responsible use of the tool and emphasize the importance of ethical behavior in network monitoring and analysis.
 
 ### About
 
